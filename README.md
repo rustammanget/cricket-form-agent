@@ -6,8 +6,6 @@ An AI agent built with **LangGraph** that compares cricket **teams** and **playe
 
 Enable these lines after you upload the three screenshots to the repository, by deleting this line and the closing line below:
 ![Ask the agent](screenshot_agent.png)
-![Team preview](screenshot_teams.png)
-![Player comparison](screenshot_players.png)
 
 A static picture of the screen with **fictional** teams and players is in [`ui_preview.html`](ui_preview.html). Download it and open it in a browser.
 
