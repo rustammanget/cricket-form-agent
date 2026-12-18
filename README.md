@@ -8,6 +8,7 @@ Enable these lines after you upload the three screenshots to the repository, by 
 ![Ask the agent](screenshot_agent.png)
 
 A static picture of the screen with **fictional** teams and players is in [`ui_preview.html`](ui_preview.html). Download it and open it in a browser.
+or [Open the preview](https://rustammanget.github.io/cricket-form-agent/ui_preview.html)
 
 ## Why an agent and not a chatbot?
 
