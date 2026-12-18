@@ -1,0 +1,6 @@
+# API answers saved on disk: do NOT publish (see Highlightly terms)
+cricket_cache.json
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
